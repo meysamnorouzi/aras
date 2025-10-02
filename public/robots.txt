@@ -1,0 +1,20 @@
+# Robots.txt for CommaSystem
+# https://commasystem.aminafshar.ir
+
+User-agent: *
+Allow: /
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+# Allow important resources
+Allow: /css/
+Allow: /js/
+Allow: /images/
+Allow: /fonts/
+Allow: /logo.png
+
+# Sitemap
+Sitemap: https://commasystem.aminafshar.ir/sitemap.xml

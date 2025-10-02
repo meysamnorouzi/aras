@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+/* Import custom fonts if needed */
+@font-face {
+  font-family: 'Vazir';
+  src: url('/fonts/IRANYekanX-Regular.woff2') format('woff2'),
+       url('/fonts/IRANYekanX-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazir';
+  src: url('/fonts/IRANYekanX-Bold.woff2') format('woff2'),
+       url('/fonts/IRANYekanX-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Vazir';
+  src: url('/fonts/IRANYekanX-Light.woff2') format('woff2'),
+       url('/fonts/IRANYekanX-Light.woff') format('woff');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  /* Custom color palette using OKLCH - Yellow as primary */
+  --color-yellow-50: oklch(0.98 0.02 85);
+  --color-yellow-100: oklch(0.95 0.04 85);
+  --color-yellow-200: oklch(0.90 0.06 85);
+  --color-yellow-300: oklch(0.85 0.08 85);
+  --color-yellow-400: oklch(0.78 0.10 85);
+  --color-yellow-500: oklch(0.72 0.11 85);
+  --color-yellow-600: oklch(0.65 0.12 85);
+  --color-yellow-700: oklch(0.58 0.13 85);
+  --color-yellow-800: oklch(0.50 0.14 85);
+  --color-yellow-900: oklch(0.42 0.15 85);
+  --color-yellow-950: oklch(0.35 0.16 85);
+
+  /* Red color palette for accents */
+  --color-red-50: oklch(0.98 0.02 25);
+  --color-red-100: oklch(0.95 0.04 25);
+  --color-red-200: oklch(0.90 0.06 25);
+  --color-red-300: oklch(0.85 0.08 25);
+  --color-red-400: oklch(0.78 0.10 25);
+  --color-red-500: oklch(0.72 0.11 25);
+  --color-red-600: oklch(0.35 0.16 25);
+  --color-red-700: oklch(0.43 0.21 25);
+  --color-red-800: oklch(0.50 0.14 25);
+  --color-red-900: oklch(0.42 0.15 25);
+  --color-red-950: oklch(0.35 0.16 25);
+
+  /* Neutral color palette */
+  --color-neutral-50: oklch(0.98 0.01 0);
+  --color-neutral-100: oklch(0.95 0.02 0);
+  --color-neutral-200: oklch(0.90 0.03 0);
+  --color-neutral-300: oklch(0.85 0.04 0);
+  --color-neutral-400: oklch(0.78 0.05 0);
+  --color-neutral-500: oklch(0.72 0.06 0);
+  --color-neutral-600: oklch(0.65 0.07 0);
+  --color-neutral-700: oklch(0.58 0.08 0);
+  --color-neutral-800: oklch(0.50 0.09 0);
+  --color-neutral-900: oklch(0.42 0.10 0);
+  --color-neutral-950: oklch(0.35 0.11 0);
+
+  /* Custom font families */
+  --font-family-vazir: 'Vazir', 'Tahoma', 'Arial', sans-serif;
+  --font-family-sans: 'Vazir', 'Tahoma', 'Arial', sans-serif;
+
+  /* Custom spacing values */
+  --spacing-18: 4.5rem;      /* 72px */
+  --spacing-22: 5.5rem;      /* 88px */
+  --spacing-26: 6.5rem;      /* 104px */
+  --spacing-30: 7.5rem;      /* 120px */
+  --spacing-34: 8.5rem;      /* 136px */
+  --spacing-38: 9.5rem;      /* 152px */
+  --spacing-42: 10.5rem;     /* 168px */
+  --spacing-46: 11.5rem;     /* 184px */
+  --spacing-50: 12.5rem;     /* 200px */
+  --spacing-54: 13.5rem;     /* 216px */
+  --spacing-58: 14.5rem;     /* 232px */
+  --spacing-62: 15.5rem;     /* 248px */
+}
+
+/* Custom animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes zoom-slow {
+  0% { transform: scale(1.05); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1.05); }
+}
+
+@keyframes fade-in {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-zoom-slow {
+  animation: zoom-slow 20s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 1s ease-out forwards;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* Line clamp utility */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Focus styles for better accessibility */
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #dc2626;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b91c1c;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* RTL Support */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .flex {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .space-x-8 > * + * {
+  margin-right: 2rem;
+  margin-left: 0;
+}
+
+[dir="rtl"] .space-x-4 > * + * {
+  margin-right: 1rem;
+  margin-left: 0;
+}
+
+[dir="rtl"] .ml-2 {
+  margin-left: 0;
+  margin-right: 0.5rem;
+}
+
+[dir="rtl"] .mr-2 {
+  margin-right: 0;
+  margin-left: 0.5rem;
+}
+
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .text-right {
+  text-align: left;
+}
+
+[dir="rtl"] .border-l-4 {
+  border-left: none;
+  border-right: 4px solid;
+}
+
+[dir="rtl"] .border-r-4 {
+  border-right: none;
+  border-left: 4px solid;
+}
+
+/* Selection styles */
+::selection {
+  background-color: #dc2626;
+  color: white;
+}
+
+::-moz-selection {
+  background-color: #dc2626;
+  color: white;
+}
+
+/* Performance optimization for slow connections */
+.slow-connection * {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+.slow-connection img {
+  filter: blur(0.5px);
+}
