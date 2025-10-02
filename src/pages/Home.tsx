@@ -80,9 +80,9 @@ const Home = () => {
         </div>
         
         {/* Floating Elements */}
-        <div className="absolute top-20 left-10 w-16 h-16 rounded-full bg-red-500/20 backdrop-blur-sm animate-float"></div>
-        <div className="absolute bottom-32 right-16 w-24 h-24 rounded-full bg-red-500/20 backdrop-blur-sm animate-float animation-delay-2000"></div>
-        <div className="absolute top-1/3 right-1/4 w-12 h-12 rounded-full bg-red-500/20 backdrop-blur-sm animate-float animation-delay-4000"></div>
+        <div className="absolute top-20 left-10 w-16 h-16 rounded-full bg-yellow-500/20 backdrop-blur-sm animate-float"></div>
+        <div className="absolute bottom-32 right-16 w-24 h-24 rounded-full bg-yellow-500/20 backdrop-blur-sm animate-float animation-delay-2000"></div>
+        <div className="absolute top-1/3 right-1/4 w-12 h-12 rounded-full bg-yellow-500/20 backdrop-blur-sm animate-float animation-delay-4000"></div>
         
         <div className={`relative z-20 text-center text-white px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <div className="mb-6 flex justify-center">

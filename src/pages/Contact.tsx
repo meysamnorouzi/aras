@@ -181,7 +181,7 @@ const Contact = () => {
                       value={formData.email}
                       onChange={handleInputChange}
                       required
-                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all duration-300"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-yellow-500 focus:border-transparent transition-all duration-300"
                       placeholder="Enter your email"
                     />
                   </div>
@@ -198,7 +198,7 @@ const Contact = () => {
                       name="phone"
                       value={formData.phone}
                       onChange={handleInputChange}
-                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all duration-300"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-yellow-500 focus:border-transparent transition-all duration-300"
                       placeholder="Enter your phone number"
                     />
                   </div>
@@ -213,7 +213,7 @@ const Contact = () => {
                       name="company"
                       value={formData.company}
                       onChange={handleInputChange}
-                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all duration-300"
+                      className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-yellow-500 focus:border-transparent transition-all duration-300"
                       placeholder="Enter company name"
                     />
                   </div>
@@ -230,14 +230,14 @@ const Contact = () => {
                     onChange={handleInputChange}
                     required
                     rows={5}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all duration-300 resize-none"
+                    className="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-yellow-500 focus:border-transparent transition-all duration-300 resize-none"
                     placeholder="Tell us about your project requirements..."
                   />
                 </div>
                 
                 <button
                   type="submit"
-                  className="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-4 px-8 rounded-xl shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-xl focus:ring-4 focus:ring-red-300 text-lg inline-flex items-center justify-center group"
+                  className="w-full bg-yellow-500 hover:bg-yellow-400 text-white font-bold py-4 px-8 rounded-xl shadow-lg transition-all duration-300 transform hover:-translate-y-1 hover:shadow-xl focus:ring-4 focus:ring-yellow-300 text-lg inline-flex items-center justify-center group"
                 >
                   Send Message
                   <Send className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
@@ -250,8 +250,8 @@ const Contact = () => {
               {/* Company Info */}
               <div className="bg-white p-8 rounded-2xl shadow-lg">
                 <div className="flex items-center mb-6">
-                  <div className="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center mr-4">
-                    <Building2 className="h-6 w-6 text-red-600" />
+                  <div className="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center mr-4">
+                    <Building2 className="h-6 w-6 text-yellow-600" />
                   </div>
                   <h3 className="text-2xl font-bold text-gray-900">Comma System</h3>
                 </div>
@@ -260,11 +260,11 @@ const Contact = () => {
                 </p>
                 <div className="space-y-3">
                   <div className="flex items-center text-sm text-gray-600">
-                    <Clock className="h-4 w-4 mr-2 text-red-500" />
+                    <Clock className="h-4 w-4 mr-2 text-yellow-500" />
                     <span>Business Hours: Mon-Fri 9:00 AM - 6:00 PM</span>
                   </div>
                   <div className="flex items-center text-sm text-gray-600">
-                    <MapPin className="h-4 w-4 mr-2 text-red-500" />
+                    <MapPin className="h-4 w-4 mr-2 text-yellow-500" />
                     <span>Tehran, Iran</span>
                   </div>
                 </div>
@@ -276,7 +276,7 @@ const Contact = () => {
                 <ul className="space-y-3">
                   {services.map((service, index) => (
                     <li key={index} className="flex items-center text-gray-700">
-                      <div className="w-2 h-2 bg-red-500 rounded-full mr-3"></div>
+                      <div className="w-2 h-2 bg-yellow-500 rounded-full mr-3"></div>
                       {service}
                     </li>
                   ))}
@@ -284,14 +284,14 @@ const Contact = () => {
               </div>
               
               {/* CTA */}
-              <div className="bg-gradient-to-r from-red-600 to-red-700 p-8 rounded-2xl text-white text-center">
+              <div className="bg-gradient-to-r from-yellow-500 to-yellow-600 p-8 rounded-2xl text-white text-center">
                 <h3 className="text-2xl font-bold mb-4">Need Immediate Assistance?</h3>
-                <p className="mb-6 text-red-100">
+                <p className="mb-6 text-yellow-100">
                   Call us directly for urgent inquiries and technical support.
                 </p>
                 <a 
                   href="tel:+982191007601"
-                  className="inline-flex items-center bg-white text-red-600 font-bold px-6 py-3 rounded-xl hover:bg-gray-100 transition-colors duration-300"
+                  className="inline-flex items-center bg-white text-yellow-600 font-bold px-6 py-3 rounded-xl hover:bg-gray-100 transition-colors duration-300"
                 >
                   <Phone className="h-5 w-5 mr-2" />
                   Call Now
@@ -345,7 +345,7 @@ const Contact = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 
               href="tel:+982191007601"
-              className="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl focus:ring-4 focus:ring-red-300 text-lg inline-flex items-center justify-center"
+              className="bg-yellow-500 hover:bg-yellow-400 text-white font-bold px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl focus:ring-4 focus:ring-yellow-300 text-lg inline-flex items-center justify-center"
             >
               <Phone className="mr-2 h-5 w-5" />
               Call Us Now

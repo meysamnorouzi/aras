@@ -90,7 +90,7 @@ const Blog = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-white mb-6">
             Latest
-            <span className="text-red-500"> Insights</span>
+            <span className="text-yellow-500"> Insights</span>
           </h1>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
             Stay updated with the latest trends, technical insights, and industry knowledge in glass architecture and fittings.
@@ -119,7 +119,7 @@ const Blog = () => {
                   className="w-full h-64 lg:h-full object-cover hover:scale-110 transition-transform duration-500"
                 />
                 <div className="absolute top-4 left-4">
-                  <span className="bg-red-600 text-white px-3 py-1 rounded-full text-sm font-bold">
+                  <span className="bg-yellow-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                     FEATURED
                   </span>
                 </div>
@@ -127,7 +127,7 @@ const Blog = () => {
               
               <div className="p-8 lg:p-12 flex flex-col justify-center">
                 <div className="flex items-center gap-4 mb-4">
-                  <span className="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-semibold">
+                  <span className="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm font-semibold">
                     {featuredPost.category}
                   </span>
                   <div className="flex items-center text-gray-500 text-sm">
@@ -177,7 +177,7 @@ const Blog = () => {
                 key={index}
                 className={`px-6 py-3 rounded-xl font-semibold transition-all duration-300 transform hover:-translate-y-1 ${
                   category.active
-                    ? 'bg-red-600 text-white shadow-lg'
+                    ? 'bg-yellow-500 text-white shadow-lg'
                     : 'bg-white text-gray-700 hover:bg-gray-200 hover:shadow-md'
                 }`}
               >
@@ -204,7 +204,7 @@ const Blog = () => {
                     className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
                   />
                   <div className="absolute top-4 left-4">
-                    <span className="bg-red-600 text-white px-3 py-1 rounded-full text-sm font-bold">
+                    <span className="bg-yellow-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                       {post.category}
                     </span>
                   </div>
@@ -243,7 +243,7 @@ const Blog = () => {
                   
                   <Link 
                     to={`/blog/${post.id}`}
-                    className="inline-flex items-center text-red-600 font-semibold hover:text-red-700 transition-colors group-hover:translate-x-1"
+                    className="inline-flex items-center text-yellow-600 font-semibold hover:text-yellow-700 transition-colors group-hover:translate-x-1"
                   >
                     Read More
                     <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
@@ -256,21 +256,21 @@ const Blog = () => {
       </section>
 
       {/* Newsletter Section */}
-      <section className="py-20 bg-gradient-to-r from-red-600 to-red-700">
+      <section className="py-20 bg-gradient-to-r from-yellow-500 to-yellow-600">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
             Stay Updated
           </h2>
-          <p className="text-xl text-red-100 mb-8 leading-relaxed">
+          <p className="text-xl text-yellow-100 mb-8 leading-relaxed">
             Subscribe to our newsletter to receive the latest articles, industry insights, and product updates directly in your inbox.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
             <input
               type="email"
               placeholder="Enter your email"
-              className="flex-1 px-4 py-3 rounded-xl border-0 focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-red-600 text-gray-900 placeholder-gray-500"
+              className="flex-1 px-4 py-3 rounded-xl border-0 focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-yellow-500 text-gray-900 placeholder-gray-500"
             />
-            <button className="bg-white text-red-600 font-bold px-6 py-3 rounded-xl hover:bg-gray-100 transition-colors duration-300 transform hover:-translate-y-1 hover:shadow-lg focus:ring-4 focus:ring-white focus:ring-offset-2 focus:ring-offset-red-600">
+            <button className="bg-white text-yellow-600 font-bold px-6 py-3 rounded-xl hover:bg-gray-100 transition-colors duration-300 transform hover:-translate-y-1 hover:shadow-lg focus:ring-4 focus:ring-white focus:ring-offset-2 focus:ring-offset-yellow-500">
               Subscribe
             </button>
           </div>
@@ -289,7 +289,7 @@ const Blog = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link 
               to="/products"
-              className="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl focus:ring-4 focus:ring-red-300 text-lg inline-flex items-center justify-center group"
+              className="bg-yellow-500 hover:bg-yellow-400 text-white font-bold px-8 py-4 rounded-xl shadow-2xl transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl focus:ring-4 focus:ring-yellow-300 text-lg inline-flex items-center justify-center group"
             >
               Explore Products
               <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
